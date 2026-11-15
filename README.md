@@ -39,7 +39,7 @@ These repositories reflect how I approach product development:
 |---|---|---|
 | [Customer Portal Prototype](https://annika-mann.github.io/customer-portal-prototype/) | Customer-facing product mock-ups for portal features, checkout and self-service workflows. | Live |
 | [Operations Hub Prototype](https://annika-mann.github.io/operations-hub-prototype/) | Internal tooling concepts for customer operations, support workflows and administrative customer management. | Live |
-| [Product Case Studies](https://annika-mann.github.io/product-case-studies/) | Independent product cases exploring customer journeys, product opportunities and systems thinking. | Ongoing |
+| [Product Case Studies](https://annika-mann.github.io/product-case-studies/) | Independent product cases exploring customer journeys, product opportunities and systems thinking. | Live |
 
 ## Portfolio Roadmap
 
